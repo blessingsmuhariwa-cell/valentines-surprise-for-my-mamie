@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day, Mrs M ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Righteous&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #ff69b4, #87ceeb); /* Pink to blue anime sky vibe */
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            text-align: center;
+            overflow: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            font-family: 'Righteous', cursive;
+            font-size: 3em;
+            color: #ff1493; /* Deep pink */
+            text-shadow: 2px 2px 4px #000;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: url('https://i.imgur.com/heart.png') no-repeat center/cover; /* Replace with an anime heart image URL if you want */
+            animation: float 5s linear infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+        .song-embed {
+            margin: 20px auto;
+            width: 300px;
+        }
+        /* Add your photos here */
+        .photo-gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Valentine's Day, Mrs M! ❤️</h1>
+        <p>[Paste the love letter paragraph here—or I already did below for copy-paste ease]</p>
+        <p>Happy Valentine's Day, my Mrs M—my Mamie, my Takondwa Banda ❤️ From the moment I spotted 'Hinata' in that scandals group, with my Kakashi vibes drawing me in, I knew fate was scripting our anime epic. We started as online friends, bonding over Naruto and shared laughs, but on November 3, 2024, we leveled up to something real. Those endless texts, voice notes, video calls, and our first Ludo battles? Pure magic. You made the first move for that school trip meetup, and though my shyness and insecurities held me back, deep down I saw you as the one—the hero to save my soul, the love I'd been waiting for.</p>
+        <p>Fast forward to our first IRL chapter on February 14, 2025: You traveled from Ntcheu to Blantyre, heart racing as we met. Shy smiles, market chips, lodge chills, photos, videos, and that unbreakable connection—even through the awkward firsts. We laughed, loved, and powered through ups and downs. June brought me to Ntcheu, staying at my sister's, our 'first meet' vibes all over again. Walks turning into lodge adventures, nights of fun, and you braving late hours just for us. No minibuses? We turned it into our first sleepover, baths, walks, and Depot goodbyes that hurt but strengthened us.</p>
+        <p>Your birthday on June 29, 2025? I surprised you at school—TikToks to 'Rock Your Body,' epic views, and you lending me your top when I was cold. Pure gratitude. Even when taxis ghosted, you calmed my anxiety like a true partner. September flipped the script—you came to Blantyre, we crashed at my friend's, worked through arguments, and came out stronger. I love how we never let go. Back in Ntcheu, we unlocked new levels: smoking weed on hills, watching IT: Welcome to Derry (finished it this year!), SpongeBob marathons, adventures that felt like our own anime arc.</p>
+        <p>November to now? Long distance tested us, but January 2026 in Zomba was our longest chapter yet—at Nasawa Technical College, you traveled from Lakeview University just for me. Late arrival worries melted into weeks of cooking, smoking, bingeing Chainsaw Man (Reze arc), Demon Slayer (Infinity Castle arc), Chains FR, Sassy the Sasquatch, Big Lez Show. Gaming GTA San Andreas, Vice City, Need for Speed, Blood Strike, and Water Sort on your PC. Sex, songs, laughs— we even extended it, dodging pregnancy scares but staying solid. Saying goodbye was emotional, but I'm grateful for every moment.</p>
+        <p>Through financial lows, you've been my rock—sharing your money, buying me birthday cake, believing in us. We've grown into a power couple, facing judgments, school, distance, but always choosing each other. This Valentine's, as we prep for our next meetup, know you're my everything. Let's keep writing this story—our anime love eternal. I love you, Mrs M. ❤️</p>
+        
+        <div class="song-embed">
+            <!-- Spotify Embed for "Drugs You Should Try It" by Travis Scott -->
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5rBZFk8W8csRqIFXwzCmKi?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <!-- If Spotify doesn't work, use YouTube: Search for the song, get embed code like <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe> -->
+        </div>
+        
+        <div class="photo-gallery">
+            <!-- Add your photos here: Upload to Imgur, paste URLs -->
+            <img src="https://via.placeholder.com/200?text=Our+First+Meetup" alt="Our memories">
+            <img src="https://via.placeholder.com/200?text=Birthday+TikTok" alt="Our memories">
+            <img src="https://via.placeholder.com/200?text=Zomba+Adventures" alt="Our memories">
+        </div>
+    </div>
+    
+    <div class="hearts"></div>
+    
+    <script>
+        // Floating hearts animation
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's'; // 3-6s
+            document.querySelector('.hearts').appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }
+        setInterval(createHeart, 300); // New heart every 300ms
+    </script>
+</body>
+</html>
